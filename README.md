@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="read-live-transform-app — A companion PWA to Read. Live. Transform.: A Practical Reading of the Qur'an — read the verse, live the practice, keep the change." width="100%">
+  <img src="assets/readme/card.svg" alt="read-live-transform-app: A companion PWA to Read. Live. Transform.: A Practical Reading of the Qur'an - read the verse, live the practice, keep the change." width="100%">
 </p>
 <!-- visual:end -->
 
