@@ -194,3 +194,10 @@ See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** and the code audit in
 Copyright © 2026 Dr Sohil Momin. All rights reserved.
 
 </div>
+
+## Tests
+
+```
+node test-node.js
+28 passed, 0 failed
+```
